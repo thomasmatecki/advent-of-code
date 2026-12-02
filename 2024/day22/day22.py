@@ -3,8 +3,6 @@ from collections import defaultdict
 from functools import reduce
 from itertools import islice, pairwise
 from operator import xor
-import secrets
-
 
 mix = xor
 

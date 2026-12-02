@@ -2,7 +2,7 @@
 // README at: https://github.com/devcontainers/templates/tree/main/src/ubuntu
 {
 	"name": "Ubuntu",
-	"image": "mcr.microsoft.com/devcontainers/base:jammy",
+	"image": "mcr.microsoft.com/devcontainers/base:noble",
 	"postCreateCommand": ".devcontainer/postCreate.sh",
 	"features": {
 		"ghcr.io/devcontainers/features/go:1": {},
@@ -10,7 +10,9 @@
 		"ghcr.io/devcontainers-extra/features/zig:1": {
 			"version": "0.14.0"
 		},
-		"ghcr.io/devcontainers/features/python:1": {}
+		"ghcr.io/devcontainers/features/python:1": {},
+		"ghcr.io/devcontainers/features/java:1": {},
+		"ghcr.io/devcontainers-extra/features/clojure-asdf:2": {}
 	},
 	"customizations": {
 		"vscode": {
@@ -20,7 +22,8 @@
 			},
 			"extensions": [
 				"ms-python.python",
-				"ziglang.vscode-zig"
+				"ziglang.vscode-zig",
+				"betterthantomorrow.calva"
 			]
 		}
 	}

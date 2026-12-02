@@ -1,0 +1,4 @@
+{:paths ["src" "input"]
+ :aliases {:run {:main-opts ["-m" "aoc.main"]}
+           :dev {:extra-paths ["dev"]
+                 :extra-deps {nrepl/nrepl {:mvn/version "1.0.0"}}}}}

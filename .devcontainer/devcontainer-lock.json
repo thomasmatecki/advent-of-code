@@ -1,0 +1,34 @@
+{
+  "features": {
+    "ghcr.io/devcontainers-extra/features/clojure-asdf:2": {
+      "version": "2.0.16",
+      "resolved": "ghcr.io/devcontainers-extra/features/clojure-asdf@sha256:4977b0185a1817f4aadd89e5a66cd42801f547427a025b082ae20261d8b37e80",
+      "integrity": "sha256:4977b0185a1817f4aadd89e5a66cd42801f547427a025b082ae20261d8b37e80"
+    },
+    "ghcr.io/devcontainers-extra/features/zig:1": {
+      "version": "1.1.2",
+      "resolved": "ghcr.io/devcontainers-extra/features/zig@sha256:050ea23ff551aeb7609801a9ac4fe6379aae6371c9573ec96f35b65843cedcd5",
+      "integrity": "sha256:050ea23ff551aeb7609801a9ac4fe6379aae6371c9573ec96f35b65843cedcd5"
+    },
+    "ghcr.io/devcontainers/features/go:1": {
+      "version": "1.4.1",
+      "resolved": "ghcr.io/devcontainers/features/go@sha256:2f2ed290df9a5f1841340b14cb8a287cf0574a816967dd84dcfe42fdd97b897e",
+      "integrity": "sha256:2f2ed290df9a5f1841340b14cb8a287cf0574a816967dd84dcfe42fdd97b897e"
+    },
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "1.8.3",
+      "resolved": "ghcr.io/devcontainers/features/java@sha256:61a839211feda1e2a1f10646648a948e733e4d98d770f3a4b6698a3c5fc92abe",
+      "integrity": "sha256:61a839211feda1e2a1f10646648a948e733e4d98d770f3a4b6698a3c5fc92abe"
+    },
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "1.8.1",
+      "resolved": "ghcr.io/devcontainers/features/python@sha256:7b35df4ff12f378effab187341b1b1b2373de6dd6d027d87aa77dd246c62b517",
+      "integrity": "sha256:7b35df4ff12f378effab187341b1b1b2373de6dd6d027d87aa77dd246c62b517"
+    },
+    "ghcr.io/devcontainers/features/rust:1": {
+      "version": "1.6.1",
+      "resolved": "ghcr.io/devcontainers/features/rust@sha256:c0ec86ca53160fc71bbf9810d9c87848bf57d235c926e02f56d86da9601928d2",
+      "integrity": "sha256:c0ec86ca53160fc71bbf9810d9c87848bf57d235c926e02f56d86da9601928d2"
+    }
+  }
+}

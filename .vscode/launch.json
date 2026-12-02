@@ -54,5 +54,13 @@
             "program": "${fileDirname}",
             "buildFlags": "-buildvcs=false"
         }
+    ],
+    "compounds": [
+        {
+            "name": "Build All",
+            "configurations": [
+                "Zig Debug Main (2019)"
+            ]
+        }
     ]
 }

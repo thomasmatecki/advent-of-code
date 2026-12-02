@@ -1,8 +1,23 @@
-target/
+# OS / editor
+.DS_Store
 vscode/
+
+# Rust
+target/
+
+# Zig
 **/zig-out/
 **/.zig-cache/
 
+# Python
 **/__pycache__/
+*.pyc
+.venv/
 
-.DS_Store
+# Clojure / tooling caches
+**/.cpcache/
+**/.clj-kondo/.cache/
+**/.lsp/.cache/
+**/.calva/
+**/.nrepl-port
+**/.rebel_readline_history
