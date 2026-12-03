@@ -1,2 +1,2 @@
 [workspace]
-members = ["2026", "2020", "2021", "lib"]
+members = ["2026", "2020", "lib"]

@@ -12,15 +12,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "advent-of-code-2021"
-version = "0.1.0"
-dependencies = [
- "aoc_lib",
- "lazy_static",
- "regex",
-]
-
-[[package]]
 name = "advent-of-code-2026"
 version = "0.1.0"
 dependencies = [

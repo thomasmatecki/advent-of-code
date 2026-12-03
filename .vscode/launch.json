@@ -47,6 +47,24 @@
             "preLaunchTask": "build main",
         },
         {
+            "type": "lldb",
+            "request": "launch",
+            "name": "Rust Debug (2026)",
+            "cargo": {
+                "args": [
+                    "build",
+                    "--bin=advent-of-code-2026",
+                    "--package=advent-of-code-2026"
+                ],
+                "filter": {
+                    "name": "advent-of-code-2026",
+                    "kind": "bin"
+                }
+            },
+            "args": [],
+            "cwd": "${workspaceFolder}/2026"
+        },
+        {
             "name": "Launch Package",
             "type": "go",
             "request": "launch",
